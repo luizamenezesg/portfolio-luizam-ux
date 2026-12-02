@@ -1,5 +1,5 @@
 import { ArrowDown, FileText, Linkedin } from "lucide-react";
-import portraitImg from "@/assets/luiza-portrait-1.png";
+import portraitImg from "@/assets/luiza-portrait-2.webp";
 
 const HeroSection = () => {
   const scrollToProjects = () => {
