@@ -50,6 +50,7 @@ const columns = [
 ];
 
 const certifications = [
+  { name: "Sistemas para Internet", issuer: "Fatec Baixada Santista Rubens Lara", year: "2026" },
   { name: "Figma", issuer: "EBAC", year: "2024" },
   { name: "UX Design", issuer: "EBAC", year: "2023" },
   { name: "Design Thinking", issuer: "Conquer", year: "2021" }
@@ -97,7 +98,7 @@ const SkillsSection = () => {
               Cursos e Certificações
             </h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {certifications.map((cert) => (
               <div 
                 key={cert.name}
